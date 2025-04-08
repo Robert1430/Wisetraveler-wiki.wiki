@@ -1,126 +1,46 @@
 # References
-Author: Sean Baker
+Authors: Sean Baker, Dylan Montgomery
 
 ***
 
 ## 
 
-- **AI-Assisted Trips**  
-  Travel plans are enhanced by AI models that suggest optimal routes and recommendations based on real-time data.
+Bainbridge, L. (2021, September 21). How to Build a Location-Based Recommendation System for an E-Commerce Website. Building a Location-Based Recommendation System for Your Website. https://traveltime.com/blog/location-based-recommendation-system-ecommerce  
 
-- **Amazon Aurora**  
-  A cloud-based relational database service used for scalable and secure data management.
+Booking.com. (2023, June 14). Booking.com 2023 Sustainable Travel Report.  
 
-- **API (Application Programming Interface)**  
-  A set of protocols that allow software applications to communicate and exchange data.
+Centers for Disease Control and Prevention. (2022, November 30). Survival guide to safe and Healthy Travel. Centers for Disease Control and Prevention. https://www.cdc.gov/travel/page/survival-guide  
 
-- **Authentication Module**  
-  A system that verifies user identities and ensures secure access to the platform.
+Davies, W. (2023, July 12). 10 Useful International Travel Tips for First-Time Travelers. https://www.gooverseas.com/blog/best-international-travel-tips-for-first-time-travelers  
 
-- **Backend**  
-  The application's server-side handles data processing, API requests, and database interactions.
+Febrianto, E. (2023, August 31). Building a Personal Travel Route Optimizer: A Technical Odyssey. https://medium.com/@van.evanfebrianto/building-a-personal-travel-routeoptimizer-a-technical-odyssey-e46b5b49a1fa  
 
-- **Cloud-Based Infrastructure**  
-  Remote hosting services like AWS provide scalable storage and computing resources.
+Johnson, J. (2022, June 9). Security risks of traveling internationally: The Five Greatest Safety Concerns of Going Abroad. Jensen Hughes. https://www.jensenhughes.com/insights/thefive-greatest-risks-to-your-security-when-travelling-internationally  
 
-- **Continuous Deployment (CD)**  
-  A software development practice where updates are automatically tested and deployed to production.
+Kimberli, K. (2024, September 27). The most helpful 27 tips for first time travelers. The most helpful 26 tips for first time travelers. https://www.worldpackers.com/articles/first-timetravelers  
 
-- **Continuous Integration (CI)**  
-  A practice where code changes are frequently tested and merged to maintain software stability.
+Lehner, V. (n.d.). Safety & Security Overseas. In CDC Yellow Book 2024: Health Information for International Travel. essay, Oxford University Press. Retrieved from https://wwwnc.cdc.gov/travel/yellowbook/2024/environmental-hazards-risks/safety-andsecurity-overseas.  
 
-- **CORS (Cross-Origin Resource Sharing)**  
-  A security feature that allows web applications to make requests to different domains.
+Lisa, A. (2020, January 14). Strange laws to be aware of in the most popular countries for tourists. Stacker. https://stacker.com/travel/strange-laws-be-aware-most-popularcountries-tourists  
 
-- **Custom Trips**  
-  User-defined travel routes created with Google Places API and AI-generated recommendations.
+Merkel, B., Phillips, R. A., Descamps, S., Yoccoz, N. G., Moe, B., & Strøm, H. (2016). A probabilistic algorithm to process geolocation data. Movement Ecology, 4(26). 
+https://doi.org/10.1186/s40462-016-0091-8  
 
-- **Data Integrity**  
-  Ensuring stored data remains accurate, consistent, and secure from corruption or unauthorized changes.
+Ortiz, S. (2022, October 26). The Best Travel Agent is an AI algorithm. The best travel agent is an AI algorithm. https://www.zdnet.com/article/the-best-travel-agent-is-an-ai-algorithm/  PennState Global. (n.d.). Travel & Safety Tips To Know Before You Go. Travel & Safety Tips to Know Before You Go. https://global.psu.edu/article/travel-safety-tips-know-you-go 
 
-- **Database**  
-  A structured data collection that stores user profiles, travel preferences, and historical data.
+Statista Research Department. (2024, June 11). Number of United States residents travelling overseas from 2002 to 2023. Travel: Overseas tourism US 2023. https://www.statista.com/statistics/214774/number-of-outbound-tourists-from-the-us/  
 
-- **Dynamic Mapping**  
-  Real-time visualization of locations, routes, and travel points using interactive maps.
+Swanson, M. (2023, July 27). This is how much time travelers spend researching before booking a trip. TravelWires. https://www.travelwires.com/this-is-how-much-time-travelersspend-researching-before-booking-a-trip  
 
-- **Frontend**  
-  The user-facing part of the Wise Traveler application where interactions take place.
+Team Yellow. (2025, February 28). Lab 1 – WiseTraveler Product Description. 
 
-- **Google Maps API**  
-  A service used to provide location-based information, route planning, and real-time traffic updates.
+Turner, M. (2019, September 17). Stats: 53% of U.S. adults say cultural immersion essential to travel. Travel Agent Central. https://www.travelagentcentral.com/your-business/stats-53u-s-adults-say-cultural-immersion-essential-totravel#:~:text=Half%20want%20to%20explore%20a,the%20destination%20(48%20percent)  
 
-- **Google Places API**  
-  An API that provides detailed information about places, including reviews, photos, and contact details.
+U.S. Department of State. (2024, February 29). Best Practices for Traveler Safety. https://travel.state.gov/content/travel/en/international-travel/before-you-go/about-ournew-products/Best-Practices-for-Traveler-Safety.html  
 
-- **Health Risks Analysis**  
-  AI-assisted assessment of potential health hazards in travel destinations.
+UN Tourism. (n.d.). UN Tourism: Bringing the World Closer. UN Tourism World Tourism Barometer | Global Tourism Statistics. https://www.unwto.org/un-tourism-world-tourismbarometer-data  
 
-- **IDE (Integrated Development Environment)**  
-  A software application that provides tools for coding, debugging, and testing.
+US Department of State Bureau of Consular Affairs. (n.d.). Travel advisories. Travel Advisories. https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html/  
 
-- **Itinerary Generation**  
-  The AI-powered process of creating personalized travel plans based on user preferences.
+Woolf, M. (2024, October 15). Falling for the hype? how to evade tourist traps [new study]. PhotoAiD. https://photoaid.com/blog/touristtraps/#:~:text=About%2089%25%20of%20Americans%20have,trap%20diminished%20t heir%20trip%20enjoyment 
 
-- **Latency**  
-  Delay in processing and transmitting data across the network.
-
-- **Load Testing**  
-  A testing method that evaluates system performance under high user traffic conditions.
-
-- **Middleware**  
-  Software that facilitates communication between the front end and back end of an application.
-
-- **MFCD (Model-Function-Class Diagram)**  
-  A visual representation of the interaction between different components of Wise Traveler.
-
-- **Node.js**  
-  A JavaScript runtime that allows backend development to handle API requests and server logic.
-
-- **OpenAI API**  
-  A machine-learning-based service used for generating travel insights, recommendations, and itinerary planning.
-
-- **Periodic Traffic Congestion**  
-  Traffic patterns that occur at regular intervals, such as rush hours.
-
-- **Pre-Travel Analysis**  
-  Analyzing traffic, weather, and safety data before a trip begins.
-
-- **Prototype**  
-  A scaled-down version of the final application used to test core functionalities.
-
-- **Real-Time Alerts**  
-  Instant notifications that inform users about changes in travel conditions, safety concerns, or local events.
-
-- **Recommendation System**  
-  AI-powered suggestions for destinations, attractions, and travel routes based on user preferences.
-
-- **REST API (Representational State Transfer API)**  
-  A set of web services that allow communication between different systems.
-
-- **Return on Investment (ROI)**  
-  The financial gains from the Wise Traveler software compared to its development and operational costs.
-
-- **Scalability**  
-  The system can handle increased user traffic and data load without performance issues.
-
-- **Security Measures**  
-  Protocols like authentication, encryption, and data validation to protect user information.
-
-- **Simulation Console**  
-  A tool used for testing system functionalities under simulated real-world conditions.
-
-- **Software Deployment**  
-  The process of launching and updating Wise Traveler’s features and services.
-
-- **SQL (Structured Query Language)**  
-  A programming language used for managing relational databases like MySQL.
-
-- **Travel Data Collection**  
-  Gathering user travel behavior, preferences, and real-time location data.
-
-- **Traffic Avoidance**  
-  AI-generated alternative route suggestions to minimize congestion and delays.
-
-- **Trip Planning Module**  
-  The component of Wise Traveler that enables users to create, modify, and optimize travel itineraries.
