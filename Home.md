@@ -2,4 +2,4 @@ author: Dylan Montgomery
 
 ***
 
-WiseTraveler is a centralized AI travel guide that simplifies trip planning, offering personalized experiences so travelers can focus on the journey, not the stress. It encourages exploration beyond mainstream spots, providing unique, culturally immersive adventures while keeping travelers informed about health and safety risks.
+WiseTraveler is a web-based travel platform designed to serve as an AI travel assistant providing personalized and comprehensive travel planning and guidance. The platform consolidates essential travel information, including safety guidelines, health advisories, and cultural insights, into a single, user-friendly interface. WiseTraveler leverages user preferences and real-time data to offer tailored recommendations, helping travelers to discover hidden gems while avoiding common tourist traps. By addressing key travel challenges such as fragmented information sources and lack of cultural context, WiseTraveler enhances the travel experience, ensuring a simpler planning process and a safer, more meaningful journey.
