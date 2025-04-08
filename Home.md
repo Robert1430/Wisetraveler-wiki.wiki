@@ -1,4 +1,4 @@
-### author: Dylan Montgomery
+author: Dylan Montgomery
 
 ***
 
