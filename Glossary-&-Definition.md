@@ -1,9 +1,7 @@
 # Glossary & Definitions
-**Authors:** Sean Baker
+Authors: Sean Baker
 
-
-
-
+***
 
 - **AI-Assisted Trips**  
   Travel plans are enhanced by AI models that suggest optimal routes and recommendations based on real-time data.
