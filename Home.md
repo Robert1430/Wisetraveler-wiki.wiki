@@ -15,5 +15,5 @@ ___
 
 1. [Home](https://github.com/Robert1430/Wisetraveler-wiki/wiki)
 2. [References](https://github.com/Robert1430/Wisetraveler-wiki/wiki/References)
-3. Glossary & Definitions
+3. [Glossary & Definitions](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Glossary-&-Definition)
 4. Process, Interface, and Task Pages
