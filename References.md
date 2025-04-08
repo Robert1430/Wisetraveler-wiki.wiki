@@ -3,8 +3,6 @@ Authors: Sean Baker, Dylan Montgomery
 
 ***
 
-## 
-
 Bainbridge, L. (2021, September 21). How to Build a Location-Based Recommendation System for an E-Commerce Website. Building a Location-Based Recommendation System for Your Website. https://traveltime.com/blog/location-based-recommendation-system-ecommerce  
 
 Booking.com. (2023, June 14). Booking.com 2023 Sustainable Travel Report.  
