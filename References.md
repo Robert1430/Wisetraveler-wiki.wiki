@@ -1,5 +1,5 @@
 # References
-Author: Sean Baker**
+Author: Sean Baker
 
 ***
 
