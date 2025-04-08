@@ -13,9 +13,9 @@ WiseTraveler is a web-based travel platform designed to serve as an AI travel as
 
 ___
 
-1. [Home](https://github.com/Robert1430/Wisetraveler-wiki/wiki)
+1. [Home](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Home)
 2. [References](https://github.com/Robert1430/Wisetraveler-wiki/wiki/References)
 3. [Glossary & Definitions](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Glossary-&-Definition)
 4. [Process](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Process)
-5. [Interface]()
-6. [Tasks]()
+5. [Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface)
+6. [Tasks](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Tasks)
