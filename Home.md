@@ -13,7 +13,7 @@ WiseTraveler is a web-based travel platform designed to serve as an AI travel as
 
 ___
 
-1.Home
-2.References
-3.Glossary & Definitions
-4.Process, Interface, and Task Pages
+1. Home
+2. References
+3. Glossary & Definitions
+4. Process, Interface, and Task Pages
