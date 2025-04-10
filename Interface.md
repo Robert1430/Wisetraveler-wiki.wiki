@@ -4,7 +4,7 @@ Authors: Dylan Montgomery, Ethan Novak
 
 ***
 
-There are a total of 9 distinct interfaces.
+There are a total of 10 distinct interfaces.
 
 - User Interface (UI/UX): This is the presentation layer of the web application, including key components such as the navbar, footer, landing page, etc.
 
