@@ -23,3 +23,10 @@ There are a total of 9 distinct interfaces.
 - Sign-Up Interface: This allows users to sign up for accounts. 
 
 - Calendar Interface: This interface provides users with a calendar feature to plan and manage their trips.
+
+***
+
+# User Interface (UI/UX)
+Authors: Ethan Novak
+
+***
