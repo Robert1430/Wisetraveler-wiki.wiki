@@ -124,13 +124,13 @@ Authors: Sean Baker, Ethan Novak
   The component of Wise Traveler that enables users to create, modify, and optimize travel itineraries.
 
 - **Tourist Trap**
-  An unfulfilling, and generally expensive, foreign attraction, activity, or event. 
+An unfulfilling, and generally expensive, foreign attraction, activity, or event. 
 
 - **AI (Artificial Intelligence)**
-  A program that can perform tasks that normally require human intelligence.
+A program that can perform tasks that normally require human intelligence.
 
-- **Centralized Platform** 
-  An application that concentrates large amounts of data in a single location. 
+- **Centralized Platform**
+An application that concentrates large amounts of data in a single location. 
 
 - **Geolocation**
-  The identification of the real-world geographic location of an object.
+The identification of the real-world geographic location of an object.
