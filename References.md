@@ -1,5 +1,5 @@
 # References
-Authors: Sean Baker, Dylan Montgomery
+Authors: Sean Baker, Dylan Montgomery, Ethan Novak
 
 ***
 
@@ -24,6 +24,8 @@ Lisa, A. (2020, January 14). Strange laws to be aware of in the most popular cou
 Merkel, B., Phillips, R. A., Descamps, S., Yoccoz, N. G., Moe, B., & Strøm, H. (2016). A probabilistic algorithm to process geolocation data. Movement Ecology, 4(26). 
 https://doi.org/10.1186/s40462-016-0091-8  
 
+Office of Financial Management. (2024, October). "Travel Alerts". https://www.commerce.gov/ofm/offices/office-financial-reporting-policy-internal-controls-and-travel/travel-management/travel-alerts
+
 Ortiz, S. (2022, October 26). The Best Travel Agent is an AI algorithm. The best travel agent is an AI algorithm. https://www.zdnet.com/article/the-best-travel-agent-is-an-ai-algorithm/  PennState Global. (n.d.). Travel & Safety Tips To Know Before You Go. Travel & Safety Tips to Know Before You Go. https://global.psu.edu/article/travel-safety-tips-know-you-go 
 
 Statista Research Department. (2024, June 11). Number of United States residents travelling overseas from 2002 to 2023. Travel: Overseas tourism US 2023. https://www.statista.com/statistics/214774/number-of-outbound-tourists-from-the-us/  
@@ -41,4 +43,5 @@ UN Tourism. (n.d.). UN Tourism: Bringing the World Closer. UN Tourism World Tour
 US Department of State Bureau of Consular Affairs. (n.d.). Travel advisories. Travel Advisories. https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html/  
 
 Woolf, M. (2024, October 15). Falling for the hype? how to evade tourist traps [new study]. PhotoAiD. https://photoaid.com/blog/touristtraps/#:~:text=About%2089%25%20of%20Americans%20have,trap%20diminished%20t heir%20trip%20enjoyment 
+
 
