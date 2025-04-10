@@ -1,6 +1,6 @@
 # Home
 
-author: Dylan Montgomery
+Authors: Dylan Montgomery, Ethan Novak
 
 ***
 
@@ -11,11 +11,22 @@ WiseTraveler is a web-based travel platform designed to serve as an AI travel as
 
 # Table of Contents
 
-___
+***
 
 1. [Home](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Home)
+   1. [Table of Contents](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Home#Table-of-Contents)
 2. [References](https://github.com/Robert1430/Wisetraveler-wiki/wiki/References)
 3. [Glossary & Definitions](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Glossary-&-Definition)
 4. [Process](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Process)
 5. [Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface)
+   1. [User Interface (UI/UX)](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#user-interface-uiux)
+   2. [AI Assistant Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#ai-assistant-interface)
+   3. [Interactive Map Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#interactive-map-interface)
+   4. [Health and Safety Alerts Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#health-and-safety-alerts-interface)
+   5. [Quiz Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#quiz-interface)
+   6. [Account Management Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#account-management-interface)
+   7. [Login Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#login-interface)
+   8. [Sign-Up Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#sign-up-interface)
+   9. [Calendar Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#calendar-interface)
+   10. [Forgot Password Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#forgot-password-interface)
 6. [Tasks](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Tasks)
