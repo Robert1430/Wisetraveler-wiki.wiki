@@ -10,7 +10,7 @@
    4. [Health and Safety Alerts Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Health-&-Safety-Interface)
    5. [Quiz Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Quiz-Interface)
    6. [Account Management Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Account-Management-Interface)
-   7. [Login Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#login-interface)
+   7. [Login Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Login-Interface)
    8. [Sign-Up Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#sign-up-interface)
    9. [Calendar Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#calendar-interface)
    10. [Forgot Password Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#forgot-password-interface)
