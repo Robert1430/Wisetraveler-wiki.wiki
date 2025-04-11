@@ -4,7 +4,7 @@
 3. [Glossary & Definitions](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Glossary-&-Definition)
 4. [Process](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Process)
 5. [Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface)
-   1. [User Interface (UI/UX)](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#user-interface-uiux)
+   1. [User Interface (UI/UX)](https://github.com/Robert1430/Wisetraveler-wiki/wiki/User-Interface-(UI-UX))
    2. [AI Assistant Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#ai-assistant-interface)
    3. [Interactive Map Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#interactive-map-interface)
    4. [Health and Safety Alerts Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#health-and-safety-alerts-interface)
