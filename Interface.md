@@ -6,7 +6,8 @@ Authors: Dylan Montgomery, Ethan Novak
 
 There are a total of 10 distinct interfaces.
 
-- User Interface (UI/UX): This is the presentation layer of the web application, including key components such as the navbar, footer, landing page, etc.
+- [User Interface (UI/UX)](https://github.com/Robert1430/Wisetraveler-wiki/wiki/User-Interface-(UI-UX)):
+This is the presentation layer of the web application, including key components such as the navbar, footer, landing page, etc.
 
 - AI Assistant Interface: This is the interface where users interact with the AI chatbot to get travel-related recommendations and information.
 
