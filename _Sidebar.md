@@ -8,7 +8,7 @@
    2. [AI Assistant Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/AI-Assistant-Interface)
    3. [Interactive Map Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interactive-Map-Interface)
    4. [Health and Safety Alerts Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Health-&-Safety-Interface)
-   5. [Quiz Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#quiz-interface)
+   5. [Quiz Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Quiz-Interface)
    6. [Account Management Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#account-management-interface)
    7. [Login Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#login-interface)
    8. [Sign-Up Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#sign-up-interface)
