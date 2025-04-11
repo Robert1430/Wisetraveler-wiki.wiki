@@ -124,7 +124,7 @@ Enable users to customize recommendations based on preferences like budget, trav
 - Backend logic accounts for filter criteria when prompting the AI.
 
 ### Steps
-1. User selections filters (e.g., *"Travelling with kids"*, *"Eco-friendly destinations"*, or *"Business trip"*).
+1. User selects filters (e.g., *"Travelling with kids"*, *"Eco-friendly destinations"*, or *"Business trip"*).
 
 2. Filters are sent alongside the user query to the backend.
 
