@@ -3,8 +3,10 @@
 Authors: Dylan Montgomery, Ethan Novak
 
 ***
+## Overview
+The WiseTraveler application is composed of several user-facing interfaces, each tailored to support a specific aspect of the travel planning experience. From creating an account to receiving AI-powered suggestions, exploring interactive maps, and managing trips, these interfaces work together to ensure a smooth and intuitive user journey.
 
-There are a total of 10 distinct interfaces.
+Each item below briefly describes the functionality of a specific interface. Click the link for more information about how each one works.
 
 - [User Interface (UI/UX)](https://github.com/Robert1430/Wisetraveler-wiki/wiki/User-Interface-(UI-UX))
 : This is the presentation layer of the web application, including key components such as the navbar, footer, landing page, etc.
