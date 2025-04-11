@@ -12,6 +12,6 @@
    6. [Account Management Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Account-Management-Interface)
    7. [Login Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Login-Interface)
    8. [Sign-Up Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Signup-Interface)
-   9. [Calendar Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#calendar-interface)
+   9. [Calendar Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Calendar-Interface)
    10. [Forgot Password Interface](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Interface#forgot-password-interface)
 6. [Tasks](https://github.com/Robert1430/Wisetraveler-wiki/wiki/Tasks)
