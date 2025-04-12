@@ -40,8 +40,6 @@ Enable users to securely access their accounts.
 - Unauthenticated user sees login error.
 
 ***
-
-***
 ## Recovering a Password
 Authors: Justin Corley
 
