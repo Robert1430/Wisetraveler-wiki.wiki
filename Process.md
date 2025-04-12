@@ -1,10 +1,80 @@
 # Processes
 
-Authors: Amonte Edwards
+Authors: Amonte Edwards, Justin Corley
 
 ***
 
 This page outlines the core workflows users engage with when using WiseTraveler. Each process highlights the step-by-step journey a user takes to achieve specific goals within the app—breaking each process down by purpose, prerequisites, steps, system behavior, and expected outcomes for clarity.
+
+***
+## Logging In/Signing Up
+Authors: Justin Corley
+
+### Purpose
+Enable users to securely access their accounts.
+
+### Prerequisites
+- User is on login or signup page.
+
+- Supabase Authentication and Database are functional.
+
+- Internet connection is active.
+
+### Steps
+1. User enters email and password.
+
+2. Request is sent to Supabase Auth.
+
+3. Supabase verifies credentials.
+
+4. User is redirected to dashboard/profile.
+
+### System Behavior
+- Cookie session is stored.
+
+- Failed attempts return visible error banner.
+
+### Expected Outcome
+- Authenticated user enters app.
+
+- Unauthenticated user sees login error.
+
+***
+
+***
+## Recovering a Password
+Authors: Justin Corley
+
+### Purpose
+Allow users to securely reset their passwords.
+
+### Prerequisites
+- User has an account.
+
+- User is on forgot password page.
+
+- Supabase Auth and Brevo SMTP are working.
+
+- Internet connection is active.
+
+### Steps
+1. User enters email.
+
+2. Reset link is sent via Supabase.
+
+3. User clicks link and is redirected to reset password page.
+
+4. User sets new password.
+
+### System Behavior
+- Uses resetPasswordForEmail() from Supabase.
+
+- Logs recovery attempt.
+
+### Expected Outcome
+- User receives reset email.
+
+- User can safely change password.
 
 ***
 
