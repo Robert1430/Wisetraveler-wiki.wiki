@@ -2,6 +2,8 @@
 Authors: Sean Baker, Ethan Novak, Dylan Montgomery
 
 ***
+- **AI (Artificial Intelligence)**\
+  A program that can perform tasks that normally require human intelligence.
 
 - **AI-Assisted Trips**  
   Travel plans are enhanced by AI models that suggest optimal routes and recommendations based on real-time data.
@@ -17,6 +19,9 @@ Authors: Sean Baker, Ethan Novak, Dylan Montgomery
 
 - **Backend**  
   The application's server-side handles data processing, API requests, and database interactions.
+
+- **Centralized Platform**\
+  An application that concentrates large amounts of data in a single location. 
 
 - **Cloud-Based Infrastructure**  
   Remote hosting services like AWS provide scalable storage and computing resources.
@@ -45,6 +50,9 @@ Authors: Sean Baker, Ethan Novak, Dylan Montgomery
 - **Frontend**  
   The user-facing part of the Wise Traveler application where interactions take place.
 
+- **Geolocation**\
+  The identification of the real-world geographic location of an object.
+
 - **Google Maps API**  
   A service used to provide location-based information, route planning, and real-time traffic updates.
 
@@ -66,11 +74,11 @@ Authors: Sean Baker, Ethan Novak, Dylan Montgomery
 - **Load Testing**  
   A testing method that evaluates system performance under high user traffic conditions.
 
-- **Middleware**  
-  Software that facilitates communication between the front end and back end of an application.
-
 - **MFCD (Model-Function-Class Diagram)**  
   A visual representation of the interaction between different components of Wise Traveler.
+
+- **Middleware**  
+  Software that facilitates communication between the front end and back end of an application.
 
 - **Node.js**  
   A JavaScript runtime that allows backend development to handle API requests and server logic.
@@ -114,26 +122,17 @@ Authors: Sean Baker, Ethan Novak, Dylan Montgomery
 - **SQL (Structured Query Language)**  
   A programming language used for managing relational databases like MySQL.
 
-- **Travel Data Collection**  
-  Gathering user travel behavior, preferences, and real-time location data.
+- **Tourist Trap**\
+  An unfulfilling, and generally expensive, foreign attraction, activity, or event. 
 
 - **Traffic Avoidance**  
   AI-generated alternative route suggestions to minimize congestion and delays.
+
+- **Travel Data Collection**  
+  Gathering user travel behavior, preferences, and real-time location data.
 
 - **Traveler**
   A user of the WiseTraveler program
 
 - **Trip Planning Module**  
   The component of Wise Traveler that enables users to create, modify, and optimize travel itineraries.
-
-- **Tourist Trap**\
-  An unfulfilling, and generally expensive, foreign attraction, activity, or event. 
-
-- **AI (Artificial Intelligence)**\
-  A program that can perform tasks that normally require human intelligence.
-
-- **Centralized Platform**\
-  An application that concentrates large amounts of data in a single location. 
-
-- **Geolocation**\
-  The identification of the real-world geographic location of an object.
