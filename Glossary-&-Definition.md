@@ -1,5 +1,5 @@
 # Glossary & Definitions
-Authors: Sean Baker, Ethan Novak
+Authors: Sean Baker, Ethan Novak, Dylan Montgomery
 
 ***
 
@@ -119,6 +119,9 @@ Authors: Sean Baker, Ethan Novak
 
 - **Traffic Avoidance**  
   AI-generated alternative route suggestions to minimize congestion and delays.
+
+- **Traveler**
+  A user of the WiseTraveler program
 
 - **Trip Planning Module**  
   The component of Wise Traveler that enables users to create, modify, and optimize travel itineraries.
